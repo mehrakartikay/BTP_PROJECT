@@ -1,0 +1,17 @@
+# Reference pins. Preserve a working matched Colab PyTorch/CUDA stack.
+torch==2.10.0
+torchvision==0.25.0
+numpy==2.3.4
+scikit-learn==1.8.0
+matplotlib==3.10.1
+seaborn==0.13.2
+pandas==2.3.3
+pillow==12.1.0
+pytest==8.3.5
+# Real mode dependencies. Install in the CUDA environment.
+opencv-python-headless==4.11.0.86
+opencv-python==4.11.0.86
+mediapipe==0.10.31
+ultralytics==8.3.70
+pytorchvideo==0.1.5
+transformers==4.52.4

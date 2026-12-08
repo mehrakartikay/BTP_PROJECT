@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+data/
+.oep-local/
+cache/
+results/
+*.pt
+*.pth
+
+.DS_Store
